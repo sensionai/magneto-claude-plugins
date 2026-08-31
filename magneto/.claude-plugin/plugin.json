@@ -1,0 +1,12 @@
+{
+  "name": "magneto",
+  "version": "1.0.0",
+  "description": "Magneto is an account-companion plugin that links an existing Magneto account over OAuth and drives computers and skills that account already pays for. Discover owned marketplace skills, provision desktops on the linked plan, and run computer-use jobs. This plugin never charges or subscribes; purchases stay on magnetoapp.io.",
+  "author": {
+    "name": "Sension AI",
+    "email": "hello@sensionai.com",
+    "url": "https://magnetoapp.io"
+  },
+  "homepage": "https://magnetoapp.io",
+  "keywords": ["magneto", "computers", "mcp", "computer-use"]
+}

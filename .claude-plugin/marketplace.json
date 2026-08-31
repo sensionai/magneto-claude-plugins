@@ -1,0 +1,43 @@
+{
+  "name": "magneto-plugins",
+  "description": "Magneto plugin marketplace: drive Magneto computers, skills, and computer-use runs from Claude Code.",
+  "owner": {
+    "name": "Sension AI",
+    "email": "hello@sensionai.com",
+    "url": "https://magnetoapp.io"
+  },
+  "plugins": [
+    {
+      "name": "magneto",
+      "source": "./magneto",
+      "description": "Drive Magneto computers, skills, and computer-use runs from Claude Code.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": [
+        "magneto",
+        "computers",
+        "mcp",
+        "computer-use"
+      ],
+      "relevance": {
+        "topic": "Magneto",
+        "signals": {
+          "cli": [
+            "magneto-mcp"
+          ],
+          "hosts": [
+            "magnetoapp.io",
+            "api.magnetoapp.io",
+            "mcp.magnetoapp.io"
+          ],
+          "manifestDeps": [
+            {
+              "file": "[/\\\\]package\\.json$",
+              "pattern": "\"@magnetoagents/mcp\"\\s*:"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
